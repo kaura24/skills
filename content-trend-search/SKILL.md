@@ -28,3 +28,11 @@ description: 콘텐츠 주제를 고르기 전에 사람들이 뭘 찾는지 확
 - 주제별로 국내 흐름 / 해외 흐름 / 검색량 / 대표 질문 3개를 짧게
 - 결론: 만들 가치 있는 순서로 정렬, 근거 수치 포함
 - 검색량이 확인 안 된 주제는 "미확인"으로 표시하고 단정하지 않는다
+
+## 수집 방법 — Firecrawl
+
+사이트 확인은 Firecrawl 커넥터(custom.firecrawl)로 한다. 브라우저 수동 탐색보다 먼저 Firecrawl scrape/search로 페이지를 가져온다.
+
+- 커넥터 문서: ~/workspace/custom-connectors/custom.firecrawl/CONNECTOR.md 를 먼저 읽고 그 방식대로 호출한다.
+- 데이터랩·트렌드처럼 JS 렌더링이 필요한 페이지는 Firecrawl의 JS 렌더링 옵션으로 가져온다.
+- Firecrawl로 안 되는 페이지(로그인·차단)는 그 사실만 보고하고 브라우저 경로로 전환한다.
